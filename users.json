@@ -1,0 +1,24 @@
+{
+    "users": [
+        {
+            "fullname": "Gamel PLaza",
+            "phonenumber": "63BZQxI7g5SU4bcq4C\/nKQ==",
+            "username": "Gams",
+            "email": "Nr\/3tQK17T5a8tCW3HvEIGcxhYilKHokmasbgh\/5bBM=",
+            "password": "$2y$10$NgEVRhUld8hFl539Cw1ohuYWvUQm62YM\/NcNt1GYKBJT9ttCjcCR.",
+            "role": "admin",
+            "otp": "174675",
+            "otp_expiry": 1776752122
+        },
+        {
+            "fullname": "DWZHERdAla\/XqjqI42ICGQ==",
+            "phonenumber": "8twV6ae4e5g4WRJaNb7BSg==",
+            "username": "Maria",
+            "email": "3NoCRdzbgIS85wdkeF\/3Bofq4gY\/AliQXPDmCuEBDKw=",
+            "password": "$2y$10$ZWJ6I6jbfftyfOxD81IfOuCxCufM5RGuI5x3nzDdImDQR5TGGxSZW",
+            "role": "student",
+            "status": "approved",
+            "registered": "2026-04-20 08:42:41"
+        }
+    ]
+}
